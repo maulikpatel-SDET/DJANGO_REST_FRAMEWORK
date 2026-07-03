@@ -9,7 +9,8 @@ from rest_framework.permissions import IsAuthenticated
 from rest_framework.authentication import TokenAuthentication
 from rest_framework_simplejwt.authentication import JWTAuthentication
 from rest_framework import generics
-from .helpers import CustomPagination,IsAdminOrReadOnly,IsOwnerOrAdminOrReadOnly
+from .helpers import CustomPagination
+from .permissions import IsAdminOrReadOnly,IsOwnerOrAdminOrReadOnly
 
 
 @api_view(['GET'])
